@@ -33,4 +33,3 @@ External Links:
 3. Academia: <a href='https://ubc.academia.edu/SunhaoZhang'>https://ubc.academia.edu/SunhaoZhang</a>
 4. Github: <a href='https://github.com/zsh2003818'>https://github.com/zsh2003818
 5. Some of my research projects: <a href='/projects'>https://zsh2003818.github.io/projects</a>
-

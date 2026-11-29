@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Ποιεῖν Versus Γράφειν. Α New Interpretation of Ποιηταί and Λογογράφοι in Thucydides 1.21.1 
+title: Ποιεῖν Versus Γράφειν. Α New Interpretation of Ποιηταί and Λογογράφοι in Thucydides 1.21.1
 description: 2025
 img:
 importance: 1
@@ -16,6 +16,6 @@ The gist of the passage is quite clear. Thucydides claims that his view of early
 
 Understanding who the ποιηταί and the λογογράφοι are is crucial for grasping Thucydides’ methodological self-positioning from a reverse perspective. There is little disagreement in past scholarship regarding the identification of the ποιηταί as “poets,” since this is supported by the verb ὑμνεῖν, which evokes performance of songs and odes. By contrast, the term λογόγραφος has generated considerable debate.
 
-This study, therefore, aims to contribute to this debate by critically reassessing existing interpretations and advancing a re-interpretation of λογογράφος, in which the parallelism between ποιηταί and λογογράφοι in Thucydides’ Method Chapter is understood more in terms of oral *versus* written discourse (ποιεῖν *versus* γράφειν), than in terms of verse *versus* prose (ποίησις *versus* λόγος).
+This study, therefore, aims to contribute to this debate by critically reassessing existing interpretations and advancing a re-interpretation of λογογράφος, in which the parallelism between ποιηταί and λογογράφοι in Thucydides’ Method Chapter is understood more in terms of oral _versus_ written discourse (ποιεῖν _versus_ γράφειν), than in terms of verse _versus_ prose (ποίησις _versus_ λόγος).
 
 If Thucydides did indeed use ποιηταί and λογογράφοι to denote composers of oral and written accounts respectively, then his work marks a significant step in the transition from orality to literacy. While Herodotus may be seen as the one who gathered and committed oral accounts to writing, that transition in his case remains incomplete, insofar as writing is still largely subordinated to oral modes of composition, circulation and reception. By contrast, Thucydides elevates literacy to a status at least no longer inferior to orality, allowing it to operate in its own right.
